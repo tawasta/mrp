@@ -28,6 +28,7 @@ addon | version | maintainers | summary
 [mrp_bom_lca_excel](mrp_bom_lca_excel/) | 17.0.1.2.2 |  | Export an excel for LCA report of a BoM
 [mrp_bom_line_comment](mrp_bom_line_comment/) | 17.0.1.0.0 |  | Allow adding a comment for BoM line
 [mrp_bom_line_count](mrp_bom_line_count/) | 17.0.1.0.0 |  | Add a field for BoM line count
+[mrp_bom_line_product_tag](mrp_bom_line_product_tag/) | 17.0.1.0.0 |  | Show the component's additional product tags on BoM lines
 [mrp_bom_primary_vendor_info](mrp_bom_primary_vendor_info/) | 17.0.1.0.0 |  | Helper fields for showing primary vendor's info
 [mrp_bom_raw_material_quantities](mrp_bom_raw_material_quantities/) | 17.0.1.0.0 |  | Helper module for calculating total raw material requirements of a BOM
 [mrp_bom_structure_xlsx_cost](mrp_bom_structure_xlsx_cost/) | 17.0.1.0.0 |  | Add cost to MRP BOM Structure XLSX
