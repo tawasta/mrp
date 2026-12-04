@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+	<record id="mrp_production_form_view" model="ir.ui.view">
+		<field name="name">mrp.production.form.open.stock.location</field>
+		<field name="model">mrp.production</field>
+		<field name="inherit_id" ref="mrp.mrp_production_form_view" />
+		<field name="arch" type="xml">
+            <button name="button_unbuild" position="after">
+                <button
+                    name="open_stock_location_to_production_wizard"
+                    type="object"
+                    string="Import from Location"
+                    groups="mrp.group_mrp_manager"
+                    invisible="state == 'done'"
+                />
+		    </button>
+		</field>
+	</record>
+</odoo>
