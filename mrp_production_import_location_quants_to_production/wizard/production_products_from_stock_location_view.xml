@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="production_product_from_location_wizard" model="ir.ui.view">
+        <field name="model">production_products.from.stock_location</field>
+        <field name="arch" type="xml">
+            <form id="import_from_location">
+                <group>
+                    <field name="location_id" />
+                    <field name="all_location_ids" widget="many2many_tags" />
+                    <field name="production_ids" widget="many2many_tags" />
+                </group>
+
+                <field
+                    name="product_line_ids"
+                    options="{ 'no_create': True }"
+                    nolabel="1"
+                >
+                    <tree editable="bottom">
+                        <field name="product_id" />
+                        <field name="location_id" />
+                        <field name="qty" />
+                    </tree>
+                </field>
+
+                <footer>
+                    <button
+                        type="object"
+                        name="import_products"
+                        string="Import to Production Order"
+                        class="btn-primary"
+                    />
+                    <button special="cancel" class="btn-default" string="Cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_import_location_products" model="ir.actions.act_window">
+        <field name="name">Import location products</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">production_products.from.stock_location</field>
+        <field name="target">new</field>
+        <field name="view_mode">form</field>
+        <field name="binding_model_id" ref="mrp.model_mrp_production" />
+    </record>
+</odoo>
