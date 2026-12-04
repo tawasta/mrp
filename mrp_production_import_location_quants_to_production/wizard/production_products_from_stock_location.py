@@ -1,7 +1,7 @@
 from odoo import api, fields, models
 
 
-class ProductionProductsFromStockLocation(models.Model):
+class ProductionProductsFromStockLocation(models.TransientModel):
     _name = "production_products.from.stock_location"
     _description = "Import Products from Stock location to MO"
 
