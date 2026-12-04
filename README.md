@@ -45,6 +45,7 @@ addon | version | maintainers | summary
 [mrp_operations_disable_sequence_dragging](mrp_operations_disable_sequence_dragging/) | 17.0.1.0.0 |  | Hides sequence column in operations tree view inside BoM
 [mrp_product_only_select](mrp_product_only_select/) | 17.0.1.0.0 |  | Disable creating and editing of products from the MO product field
 [mrp_production_import_location_quants_to_production](mrp_production_import_location_quants_to_production/) | 17.0.1.0.0 |  | Import products from Stock Location to MO
+[mrp_production_import_location_quants_to_production_analytic](mrp_production_import_location_quants_to_production_analytic/) | 17.0.1.0.0 |  | Import products from Stock Location to MO with Analytic Account
 [mrp_production_mass_cancel](mrp_production_mass_cancel/) | 17.0.1.0.0 |  | Allow cancellation of production orders en masse
 [mrp_production_produce_confirm_message](mrp_production_produce_confirm_message/) | 17.0.1.0.1 |  | First show a confirm message after clicking 'Produce All' button in Manufacturing order
 [mrp_production_raw_materials_to_purchase_request](mrp_production_raw_materials_to_purchase_request/) | 17.0.1.0.1 |  | Purchase request creation from manufacturing order

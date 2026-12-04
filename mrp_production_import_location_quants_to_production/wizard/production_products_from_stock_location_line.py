@@ -1,7 +1,7 @@
 from odoo import fields, models
 
 
-class ProductionProductsFromStockLocationLine(models.Model):
+class ProductionProductsFromStockLocationLine(models.TransientModel):
     _name = "production_products.from.stock_location.line"
     _description = "Production product line from Stock Location"
 

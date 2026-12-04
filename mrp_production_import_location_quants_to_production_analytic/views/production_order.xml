@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+	<record id="mrp_production_form_view_inherited" model="ir.ui.view">
+		<field name="name">mrp.production.form.analytic.distribution</field>
+		<field name="model">mrp.production</field>
+		<field name="inherit_id" ref="mrp_account.mrp_production_form_view_inherited" />
+		<field name="arch" type="xml">
+            <field name="analytic_distribution" position="attributes">
+                <attribute name="invisible">True</attribute>
+		    </field>
+
+            <div name="bom_div" position="after">
+                <t groups="stock.group_stock_manager">
+                    <field
+                        name="analytic_distribution"
+                        widget="analytic_distribution"
+                        groups="analytic.group_analytic_accounting"
+                        options="{'product_field': 'product_id', 'business_domain': 'manufacturing_order'}"
+                    />
+                </t>
+		    </div>
+		</field>
+	</record>
+</odoo>
