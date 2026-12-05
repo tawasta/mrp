@@ -21,7 +21,7 @@
 {
     "name": "Import products from Stock Location to MO",
     "summary": "Import products from Stock Location to MO",
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.0.1",
     "category": "Manufacturing",
     "website": "https://github.com/tawasta/mrp",
     "author": "Futural",

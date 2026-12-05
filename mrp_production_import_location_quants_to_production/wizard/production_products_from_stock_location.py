@@ -26,6 +26,7 @@ class ProductionProductsFromStockLocation(models.TransientModel):
     @api.onchange("location_id")
     def onchange_location(self):
         locations = self.get_stock_locations(self.location_id)
+        self.product_line_ids = False
 
         line_model = self.env["production_products.from.stock_location.line"]
 
